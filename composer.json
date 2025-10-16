@@ -1,0 +1,15 @@
+{
+  "// path: composer.json": "SOCKET app metadata",
+  "name": "socket/ev-finder",
+  "description": "SOCKET mobile-first EV charger finder for Ethiopia",
+  "type": "project",
+  "require": {
+    "php": "^8.3",
+    "ext-pdo": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Socket\\": "app/"
+    }
+  }
+}
